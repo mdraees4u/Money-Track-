@@ -2,13 +2,13 @@ Privacy Policy
 
 Effective Date: March 10, 2026
 
-MH Apps Dev ("we," "our," or "us") built the "Money Track - Wallet" app as a finance and wallet management application. This Privacy Policy explains how we handle information when you use our app.
+MH Apps Dev ("we," "our," or "us") built the "Money Track - Wallet Pro" app as a finance and wallet management application. This Privacy Policy explains how we handle information when you use our app.
 
-By using Money Track - Wallet, you agree to the practices described in this Privacy Policy.
+By using Money Track - Wallet Pro, you agree to the practices described in this Privacy Policy.
 
 1. Information We Collect
 
-Money Track - Wallet is designed to work primarily on your device.
+Money Track - Wallet Pro is designed to work primarily on your device.
 
 We may process the following types of information depending on how you use the app:
 
@@ -83,7 +83,7 @@ However, no method of electronic storage is 100% secure, and we cannot guarantee
 
 7. Children’s Privacy
 
-Money Track - Wallet is not directed to children under the age of 13. We do not knowingly collect personal information from children under 13.
+Money Track - Wallet Pro is not directed to children under the age of 13. We do not knowingly collect personal information from children under 13.
 
 If you believe a child has provided personal information through the app, please contact us and we will address the issue as appropriate.
 
